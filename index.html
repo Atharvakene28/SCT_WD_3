@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebTech Quiz Master | Test Your Knowledge</title>
+    <meta name="description" content="A modern, interactive quiz game to test your knowledge of web technologies like HTML, CSS, and JavaScript.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="decorative-circle circle-1"></div>
+    <div class="decorative-circle circle-2"></div>
+
+    <main class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="card screen active fade-in">
+            <header class="quiz-header">
+                <h1>WebTech Quiz</h1>
+                <p style="color: var(--text-muted)">Master the fundamentals of the web</p>
+            </header>
+            <div class="stat-item">
+                <p>10 Questions • 1 Minute • Pure Fun</p>
+            </div>
+            <button id="start-btn" class="btn-primary">Start Challenge</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="card screen fade-in">
+            <div class="progress-container">
+                <div id="progress" class="progress-bar"></div>
+            </div>
+            
+            <div id="question-container">
+                <div class="quiz-header" style="text-align: left; margin-bottom: 10px;">
+                    <span id="question-counter" style="color: var(--text-muted); font-size: 0.9rem;">Question 1/10</span>
+                </div>
+                <h2 id="question-text" class="question-text">Loading question...</h2>
+                <div id="options" class="options-grid">
+                    <!-- Options will be injected here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="card screen fade-in">
+            <header class="quiz-header">
+                <h1>Game Over!</h1>
+                <p id="result-message">Great effort!</p>
+            </header>
+            <div class="result-score">
+                <span id="final-score">0</span><span style="font-size: 1.5rem; color: var(--text-muted)">/10</span>
+            </div>
+            <div class="stat-item">
+                <p id="accuracy-text">Accuracy: 0%</p>
+            </div>
+            <button id="restart-btn" class="btn-primary">Try Again</button>
+        </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
